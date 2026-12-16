@@ -70,9 +70,7 @@
             '<span class="badge badge--gold">' + product.badge + '</span>' +'</div>' +
         '</div>' +
         '<div class="product-card__body">' +
-          '<div class="product-card__meta">' +
-            '<span class="veg-badge"><span class="veg-mark" aria-hidden="true"></span> Pure Veg</span>' +
-            '<span>Fresh in ' + product.prepTime + '</span>' +
+          '<div class="product-card__meta">' +'<span>Fresh in ' + product.prepTime + '</span>' +
           '</div>' +
           '<h3 class="product-card__title">' +
             '<a href="' + href + '">' + product.name + '</a>' +
@@ -260,7 +258,7 @@
             '</div>' +
             '<div class="product-card__body">' +
               '<div class="product-card__meta">' +
-                '<span class="veg-badge"><span class="veg-mark" aria-hidden="true"></span> Pure Veg Box</span>' +
+                '<span class="veg-badge"><span class="veg-mark" aria-hidden="true"></span> Combo Pack</span>' +
                 '<span>Combo Pack</span>' +
               '</div>' +
               '<h3 class="product-card__title">' + combo.name + '</h3>' +
