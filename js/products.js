@@ -412,6 +412,8 @@
   function initOrderOnlinePage() {
     const trayContainer = document.getElementById('order-tray-items');
     const subtotalEl = document.getElementById('order-subtotal');
+    const deliveryEl = document.getElementById('order-delivery-charge');
+    const grandTotalEl = document.getElementById('order-grand-total');
     const itemCountEl = document.getElementById('order-item-count');
     const clearBtn = document.getElementById('order-clear-tray');
     const form = document.getElementById('order-cod-form');
@@ -461,7 +463,11 @@
           .join('');
       }
 
+      const deliveryCharge = subtotal === 0 || subtotal >= 200 ? 0 : 30;
+      const grandTotal = subtotal + deliveryCharge;
       if (subtotalEl) subtotalEl.textContent = formatINR(subtotal);
+      if (deliveryEl) deliveryEl.textContent = deliveryCharge === 0 ? 'FREE' : formatINR(deliveryCharge);
+      if (grandTotalEl) grandTotalEl.textContent = formatINR(grandTotal);
       if (itemCountEl) itemCountEl.textContent = totalQty + (totalQty === 1 ? ' item' : ' items');
 
       trayContainer.querySelectorAll('[data-qty-inc]').forEach(function (btn) {
@@ -540,12 +546,12 @@
           return;
         }
 
-        let total = 0;
+        let subtotal = 0;
         const rowsHtml = items
           .map(function (item) {
             const qty = Number(item.qty) || 1;
             const lineTotal = (Number(item.price) || 0) * qty;
-            total += lineTotal;
+            subtotal += lineTotal;
             return (
               '<tr>' +
                 '<td><strong>' + escapeHtml(item.name) + '</strong></td>' +
@@ -557,6 +563,8 @@
           })
           .join('');
 
+        const deliveryCharge = subtotal >= 200 ? 0 : 30;
+        const total = subtotal + deliveryCharge;
         const refCode = 'SW-PREVIEW-' + String(Date.now()).slice(-6);
         const nowStr = new Date().toLocaleString('en-IN');
 
@@ -581,6 +589,8 @@
                 '</thead>' +
                 '<tbody>' + rowsHtml + '</tbody>' +
                 '<tfoot>' +
+                  '<tr><td colspan="3"><strong>Subtotal</strong></td><td style="text-align:right;">' + formatINR(subtotal) + '</td></tr>' +
+                  '<tr><td colspan="3"><strong>Delivery Charge</strong></td><td style="text-align:right;">' + (deliveryCharge === 0 ? 'FREE' : formatINR(deliveryCharge)) + '</td></tr>' +
                   '<tr><td colspan="3"><strong>Total Payable on Delivery (COD)</strong></td><td style="text-align:right;"><strong class="order-grand-total">' + formatINR(total) + '</strong></td></tr>' +
                 '</tfoot>' +
               '</table>' +
