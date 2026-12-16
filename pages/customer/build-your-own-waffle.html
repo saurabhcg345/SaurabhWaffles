@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Build Your Own Waffle | SAURABH WAFFLES — Happiness, served warm.</title>
+  <meta name="description" content="Customise your own 100% vegetarian Belgian waffle with chocolate pours, caramel gold, nuts, brownies, and gelato in Indian Rupees (₹).">
+  <link rel="icon" type="image/svg+xml" href="../../assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+</head>
+<body data-root="../.." data-page="build-your-own-waffle" data-section="menu">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header" class="site-header" role="banner"></header>
+
+  <main id="main-content">
+    <section class="page-hero page-hero--cocoa">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../menu.html">Menu</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Build Your Own Waffle</span>
+        </nav>
+        <span class="eyebrow">Custom Waffle Studio</span>
+        <h1 class="page-hero__title">Craft your own warm Belgian creation.</h1>
+        <p class="page-hero__lead">
+          Select your batter base, warm pour, and favourite crunch toppings below. Your indicative price in Indian Rupees (₹) updates live as you add to your website tray.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="step-strip" aria-label="Customization steps">
+          <span class="step-chip"><span class="step-chip__num">1</span> Choose Batter Base</span>
+          <span class="step-chip"><span class="step-chip__num">2</span> Pick Warm Belgian Pour</span>
+          <span class="step-chip"><span class="step-chip__num">3</span> Layer Crunch &amp; Gelato</span>
+        </div>
+        <div class="builder-studio-grid" id="waffle-builder-studio">
+          <div>
+            <!-- Step 1: Base -->
+            <div class="builder-group">
+              <div class="builder-group__head">
+                <h2 class="builder-group__title">1. Choose Your Waffle Base</h2>
+                <span class="badge badge--gold">Required</span>
+              </div>
+              <div class="builder-options">
+                <label class="builder-option is-selected">
+                  <input type="radio" name="waffle-base" value="classic-base" data-name="Classic Golden Base" data-price="129" checked>
+                  <span class="builder-option__name">Classic Golden Base</span>
+                  <span class="builder-option__price">₹129</span>
+                </label>
+                <label class="builder-option">
+                  <input type="radio" name="waffle-base" value="cocoa-base" data-name="Double Cocoa Base" data-price="149">
+                  <span class="builder-option__name">Double Cocoa Base</span>
+                  <span class="builder-option__price">₹149</span>
+                </label>
+                <label class="builder-option">
+                  <input type="radio" name="waffle-base" value="red-velvet-base" data-name="Red Velvet Base" data-price="159">
+                  <span class="builder-option__name">Red Velvet Base</span>
+                  <span class="builder-option__price">₹159</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 2: Warm Pour -->
+            <div class="builder-group">
+              <div class="builder-group__head">
+                <h2 class="builder-group__title">2. Pick Your Warm Pour</h2>
+                <span class="badge badge--gold">Required</span>
+              </div>
+              <div class="builder-options">
+                <label class="builder-option is-selected">
+                  <input type="radio" name="waffle-pour" value="milk-choc" data-name="Belgian Milk Chocolate" data-price="40" checked>
+                  <span class="builder-option__name">Belgian Milk Chocolate</span>
+                  <span class="builder-option__price">+₹40</span>
+                </label>
+                <label class="builder-option">
+                  <input type="radio" name="waffle-pour" value="dark-choc" data-name="70% Dark Ganache" data-price="45">
+                  <span class="builder-option__name">70% Dark Ganache</span>
+                  <span class="builder-option__price">+₹45</span>
+                </label>
+                <label class="builder-option">
+                  <input type="radio" name="waffle-pour" value="nutella" data-name="Warm Nutella Spread" data-price="55">
+                  <span class="builder-option__name">Warm Nutella Spread</span>
+                  <span class="builder-option__price">+₹55</span>
+                </label>
+                <label class="builder-option">
+                  <input type="radio" name="waffle-pour" value="salted-caramel" data-name="Salted Caramel Gold" data-price="35">
+                  <span class="builder-option__name">Salted Caramel Gold</span>
+                  <span class="builder-option__price">+₹35</span>
+                </label>
+                <label class="builder-option">
+                  <input type="radio" name="waffle-pour" value="white-choc" data-name="Belgian White Chocolate" data-price="40">
+                  <span class="builder-option__name">Belgian White Chocolate</span>
+                  <span class="builder-option__price">+₹40</span>
+                </label>
+                <label class="builder-option">
+                  <input type="radio" name="waffle-pour" value="maple-butter" data-name="Cultured Butter & Syrup" data-price="25">
+                  <span class="builder-option__name">Cultured Butter &amp; Syrup</span>
+                  <span class="builder-option__price">+₹25</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 3: Crunch & Indulgence -->
+            <div class="builder-group" style="margin-bottom: 0;">
+              <div class="builder-group__head">
+                <h2 class="builder-group__title">3. Add Crunch, Berries &amp; Gelato</h2>
+                <span class="badge badge--cocoa">Multi-Select</span>
+              </div>
+              <div class="builder-options">
+                <label class="builder-option">
+                  <input type="checkbox" name="waffle-topping" value="hazelnuts" data-name="Roasted Hazelnuts" data-price="35">
+                  <span class="builder-option__name">Roasted Hazelnuts</span>
+                  <span class="builder-option__price">+₹35</span>
+                </label>
+                <label class="builder-option">
+                  <input type="checkbox" name="waffle-topping" value="brownie" data-name="Fudge Brownie Chunks" data-price="45">
+                  <span class="builder-option__name">Fudge Brownie Chunks</span>
+                  <span class="builder-option__price">+₹45</span>
+                </label>
+                <label class="builder-option">
+                  <input type="checkbox" name="waffle-topping" value="oreo" data-name="Crushed Cookie Crumble" data-price="30">
+                  <span class="builder-option__name">Crushed Cookie Crumble</span>
+                  <span class="builder-option__price">+₹30</span>
+                </label>
+                <label class="builder-option">
+                  <input type="checkbox" name="waffle-topping" value="strawberries" data-name="Fresh Strawberries" data-price="40">
+                  <span class="builder-option__name">Fresh Strawberries</span>
+                  <span class="builder-option__price">+₹40</span>
+                </label>
+                <label class="builder-option">
+                  <input type="checkbox" name="waffle-topping" value="biscoff" data-name="Biscoff Crunch" data-price="40">
+                  <span class="builder-option__name">Biscoff Crunch</span>
+                  <span class="builder-option__price">+₹40</span>
+                </label>
+                <label class="builder-option">
+                  <input type="checkbox" name="waffle-topping" value="gelato" data-name="Vanilla Bean Gelato Scoop" data-price="50">
+                  <span class="builder-option__name">Vanilla Bean Gelato</span>
+                  <span class="builder-option__price">+₹50</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <aside class="builder-summary" aria-label="Custom waffle summary">
+            <span class="badge badge--gold">Live Custom Summary</span>
+            <h2 class="display-title" style="font-size: 1.55rem; color: var(--color-cream-50); margin-top: 0.75rem;">Your Waffle Creation</h2>
+
+            <ul class="builder-summary__list" id="builder-summary-list" style="margin-top: 1rem;"></ul>
+
+            <div class="builder-summary__total">
+              <span style="font-weight: 600; color: var(--text-inverse-muted);">Indicative Total</span>
+              <span class="builder-summary__price" id="builder-total-price">₹169</span>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 0.7rem;">
+              <button type="button" class="btn btn--caramel btn--block btn--lg" id="builder-add-tray">
+                + Add Custom Waffle to Tray
+              </button>
+              <a class="btn btn--outline-inverse btn--block btn--lg" href="./order-online.html">
+                Proceed to Website Checkout (COD)
+              </a>
+            </div>
+            <p style="margin-top: 0.9rem; font-size: 0.78rem; color: var(--text-inverse-muted);">
+              Open 24/7 · Indicative pricing in ₹ · Cash on Delivery (COD) only via website checkout.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer" role="contentinfo"></footer>
+  <script src="../../data/categories.js"></script>
+  <script src="../../data/products.js"></script>
+  <script src="../../components/header.js"></script>
+  <script src="../../components/footer.js"></script>
+  <script src="../../js/navigation.js"></script>
+  <script src="../../js/products.js"></script>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

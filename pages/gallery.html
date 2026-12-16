@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | SAURABH WAFFLES — Happiness, served warm.</title>
+  <meta name="description" content="Explore warm Belgian waffle photography from SAURABH WAFFLES, Ravet, Pune.">
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-root=".." data-page="gallery" data-section="story">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header id="site-header" class="site-header" role="banner"></header>
+
+  <main id="main-content">
+    <section class="page-hero bg-waffle-grid">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="./our-story.html">Our Craft</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Café Gallery</span>
+        </nav>
+        <span class="eyebrow">Visual Showcase</span>
+        <h1 class="page-hero__title">Fresh off the iron, plated with golden warmth.</h1>
+        <p class="page-hero__lead">
+          Filter by waffle style or click any photograph to inspect textures, glossy ganache pours, and fresh toppings up close.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" id="gallery-filter" role="group" aria-label="Filter gallery photos">
+          <button type="button" class="filter-pill is-active" data-gallery-filter="all" aria-pressed="true">All Photos</button>
+          <button type="button" class="filter-pill" data-gallery-filter="signature" aria-pressed="false">Signatures</button>
+          <button type="button" class="filter-pill" data-gallery-filter="chocolate" aria-pressed="false">Chocolate &amp; Brownie</button>
+          <button type="button" class="filter-pill" data-gallery-filter="fruit" aria-pressed="false">Fresh Fruit</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="gallery-card" tabindex="0" data-gallery-category="signature" data-title="Golden Drizzle Belgian Classic" data-subtitle="Dark chocolate & caramel gold over crisp pockets" data-reveal>
+            <img src="../assets/images/hero/hero-waffle.jpg" alt="Golden Belgian waffle with dark chocolate and caramel drizzle">
+            <figcaption class="gallery-card__caption">
+              <strong>Golden Drizzle Classic</strong>
+              <span>Signature Pour · ₹139+</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" tabindex="0" data-gallery-category="signature" data-title="Saurabh Special Waffle" data-subtitle="Vanilla bean gelato, milk chocolate & roasted almond praline" data-reveal>
+            <img src="../assets/images/products/saurabh-special.jpg" alt="Saurabh Special waffle topped with vanilla gelato and almond praline">
+            <figcaption class="gallery-card__caption">
+              <strong>Saurabh Special</strong>
+              <span>House Signature · ₹229</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" tabindex="0" data-gallery-category="chocolate" data-title="Nutella Crunch" data-subtitle="Hazelnut spread, crushed roasted hazelnuts & wafer flakes" data-reveal>
+            <img src="../assets/images/products/nutella-crunch.jpg" alt="Nutella Crunch waffle topped with hazelnuts and chocolate shavings">
+            <figcaption class="gallery-card__caption">
+              <strong>Nutella Crunch</strong>
+              <span>Chocolate Bestseller · ₹199</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" tabindex="0" data-gallery-category="chocolate" data-title="Brownie Blast" data-subtitle="Warm fudge brownie cubes & 54% Belgian dark ganache" data-reveal>
+            <img src="../assets/images/products/brownie-blast.jpg" alt="Brownie Blast cocoa waffle with fudge brownie cubes">
+            <figcaption class="gallery-card__caption">
+              <strong>Brownie Blast</strong>
+              <span>Double Cocoa · ₹219</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" tabindex="0" data-gallery-category="fruit" data-title="Berry Bliss" data-subtitle="Whipped vanilla mascarpone, strawberries & blueberries" data-reveal>
+            <img src="../assets/images/products/berry-bliss.jpg" alt="Berry Bliss waffle topped with fresh strawberries and blueberries">
+            <figcaption class="gallery-card__caption">
+              <strong>Berry Bliss</strong>
+              <span>Fruit &amp; Cream · ₹189</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" tabindex="0" data-gallery-category="signature" data-title="Caramel Crunch" data-subtitle="Salted butter caramel gold, Biscoff crumble & butterscotch pearls" data-reveal>
+            <img src="../assets/images/products/caramel-crunch.jpg" alt="Caramel Crunch Belgian waffle glazed with salted caramel and biscuit crumble">
+            <figcaption class="gallery-card__caption">
+              <strong>Caramel Crunch</strong>
+              <span>Salted Gold Classic · ₹169</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="placeholder-notice" style="margin-top: 2rem;">
+          <div>
+            <strong>[Placeholder: Store Interior &amp; Seating Photos]</strong> Additional candid photos of the Sai Vista Society, Ravet café seating and waffle-making counter can be added directly into <code>assets/images/gallery/</code>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accessible Lightbox Modal -->
+    <div class="lightbox-modal" id="gallery-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+      <div class="lightbox-modal__dialog">
+        <button type="button" class="lightbox-modal__close" id="lightbox-close" aria-label="Close photo preview">&times;</button>
+        <img class="lightbox-modal__img" id="lightbox-img" src="" alt="">
+        <div class="lightbox-modal__foot">
+          <div>
+            <strong id="lightbox-title" style="font-family:var(--font-display);font-size:1.2rem;display:block;"></strong>
+            <span id="lightbox-sub" style="font-size:0.86rem;color:var(--color-caramel-300);"></span>
+          </div>
+          <a class="btn btn--caramel btn--sm" href="./menu.html">Order From Menu</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer" role="contentinfo"></footer>
+  <script src="../data/categories.js"></script>
+  <script src="../data/products.js"></script>
+  <script src="../components/header.js"></script>
+  <script src="../components/footer.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/products.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
