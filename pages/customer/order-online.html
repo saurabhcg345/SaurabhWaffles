@@ -61,9 +61,11 @@
 
           <aside class="form-card" aria-label="Customer Order Form">
             <span class="badge badge--gold">Order Summary</span>
-            <div style="display:flex;align-items:baseline;justify-content:space-between;margin-block:1rem 1.25rem;padding-bottom:1rem;border-bottom:1px solid var(--border-subtle);">
-              <span style="font-weight:700;color:var(--text-secondary);">Total Payable (₹)</span>
-              <span id="order-subtotal" style="font-family:var(--font-display);font-size:2rem;font-weight:700;color:var(--color-cocoa-900);">₹0</span>
+            <div style="display:grid;gap:0.65rem;margin-block:1rem 1.25rem;padding-bottom:1rem;border-bottom:1px solid var(--border-subtle);">
+              <div style="display:flex;justify-content:space-between;gap:1rem;"><span>Subtotal</span><strong id="order-subtotal">₹0</strong></div>
+              <div style="display:flex;justify-content:space-between;gap:1rem;"><span>Delivery charge</span><strong id="order-delivery-charge">₹0</strong></div>
+              <div style="display:flex;justify-content:space-between;gap:1rem;align-items:baseline;"><span style="font-weight:700;color:var(--text-secondary);">Total Payable (COD)</span><strong id="order-grand-total" style="font-family:var(--font-display);font-size:2rem;color:var(--color-cocoa-900);">₹0</strong></div>
+              <small style="color:var(--text-muted);">Delivery within 3 km of Sai Vista Society, Ravet. Free delivery on orders of ₹200 or more; otherwise ₹30.</small>
             </div>
 
             <div class="cod-badge-box">
