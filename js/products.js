@@ -67,11 +67,7 @@
             '<img class="product-card__img" src="' + imgSrc + '" alt="' + product.name + ' waffle" loading="lazy">' +
           '</a>' +
           '<div class="product-card__top-tags">' +
-            '<span class="badge badge--gold">' + product.badge + '</span>' +
-            '<span class="product-card__rating" aria-label="Rated ' + product.rating + ' out of 5">' +
-              '★ ' + product.rating.toFixed(1) +
-            '</span>' +
-          '</div>' +
+            '<span class="badge badge--gold">' + product.badge + '</span>' +'</div>' +
         '</div>' +
         '<div class="product-card__body">' +
           '<div class="product-card__meta">' +
