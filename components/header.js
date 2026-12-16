@@ -50,7 +50,7 @@
         { label: 'Our Story', href: 'pages/our-story.html', desc: 'From Ravet kitchen to Pune favourite' },
         { label: 'Our Ingredients', href: 'pages/our-ingredients.html', desc: 'Belgian cocoa, butter & fresh berries' },
         { label: 'Gallery', href: 'pages/gallery.html', desc: 'Inside our warm dessert café' },
-        { label: 'Customer Reviews', href: 'pages/customer/reviews.html', desc: 'Rated 4.9★ by waffle lovers' }
+        { label: 'Customer Reviews', href: 'pages/customer/reviews.html', desc: 'View sample layout and share your experience' }
       ]
     },
     {
