@@ -67,10 +67,12 @@
             '<img class="product-card__img" src="' + imgSrc + '" alt="' + product.name + ' waffle" loading="lazy">' +
           '</a>' +
           '<div class="product-card__top-tags">' +
-            '<span class="badge badge--gold">' + product.badge + '</span>' +'</div>' +
+            '<span class="badge badge--gold">' + product.badge + '</span>' +
+          '</div>' +
         '</div>' +
         '<div class="product-card__body">' +
-          '<div class="product-card__meta">' +'<span>Fresh in ' + product.prepTime + '</span>' +
+          '<div class="product-card__meta">' +
+            '<span>Fresh in ' + product.prepTime + '</span>' +
           '</div>' +
           '<h3 class="product-card__title">' +
             '<a href="' + href + '">' + product.name + '</a>' +
