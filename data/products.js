@@ -27,14 +27,14 @@
         'Crafted by Saurabh Ganorkar as our signature café centrepiece, this warm double-pocket Belgian waffle balances crisp caramelized edges with velvety Belgian milk chocolate, house salted caramel gold, a scoop of creamy vanilla bean gelato, and hand-crushed roasted almond praline.',
       toppings: ['Vanilla Gelato', 'Milk Chocolate', 'Caramel Gold', 'Almond Praline'],
       ingredients: [
-        '12-hour rested 100% vegetarian Belgian waffle batter',
+        'Belgian waffle batter',
         'Cultured dairy butter & pearl sugar',
         'Tempered Belgian milk chocolate couverture',
         'House-simmered salted caramel gold',
         'Madagascar vanilla bean gelato scoop',
         'Roasted almond & hazelnut praline crunch'
       ],
-      allergens: 'Contains dairy, wheat (gluten), soy lecithin, and tree nuts (almonds, hazelnuts).',
+      allergens: 'For current ingredient and allergen details, contact the store before ordering.',
       image: 'assets/images/products/saurabh-special.jpg',
       pagePath: 'pages/products/saurabh-special.html'
     },
@@ -55,13 +55,13 @@
         'Our most-ordered chocolate indulgence across Ravet. Baked crisp on cast iron and finished immediately with warmed hazelnut-cocoa Nutella spread, roasted chopped hazelnuts, delicate feuilletine wafer crunch, and dark chocolate curls.',
       toppings: ['Nutella Spread', 'Roasted Hazelnuts', 'Wafer Crunch'],
       ingredients: [
-        'Golden 100% vegetarian Belgian batter',
+        'Golden Belgian waffle batter',
         'Warm Nutella hazelnut cocoa spread',
         'Toasted crushed hazelnuts',
         'Crispy feuilletine wafer flakes',
         'Fine dark chocolate shavings'
       ],
-      allergens: 'Contains dairy, wheat (gluten), soy, and tree nuts (hazelnuts).',
+      allergens: 'For current ingredient and allergen details, contact the store before ordering.',
       image: 'assets/images/products/nutella-crunch.jpg',
       pagePath: 'pages/products/nutella-crunch.html'
     },
@@ -79,16 +79,16 @@
       shortDesc:
         'Dark cocoa waffle layered with warm house-baked fudge brownie cubes, 54% Belgian dark ganache, and salted caramel ribbons.',
       longDesc:
-        'Built for serious chocolate lovers: a rich Dutch-process cocoa waffle base layered with warm eggless fudge brownie chunks, glossy 54% Belgian dark chocolate ganache, and delicate salted caramel gold ribbons.',
+        'Built for serious chocolate lovers: a rich Dutch-process cocoa waffle base layered with warm  fudge brownie chunks, glossy 54% Belgian dark chocolate ganache, and delicate salted caramel gold ribbons.',
       toppings: ['Fudge Brownie', 'Dark Ganache', 'Salted Caramel'],
       ingredients: [
         'Dutch-process dark cocoa waffle batter',
-        'Warm eggless fudge brownie cubes',
+        'Warm  fudge brownie cubes',
         '54% Belgian dark chocolate ganache',
         'House salted caramel gold drizzle',
         'Dark cocoa nib garnish'
       ],
-      allergens: 'Contains dairy, wheat (gluten), and soy lecithin. Prepared in a kitchen handling tree nuts.',
+      allergens: 'For current ingredient and allergen details, contact the store before ordering.',
       image: 'assets/images/products/brownie-blast.jpg',
       pagePath: 'pages/products/brownie-blast.html'
     },
@@ -115,7 +115,7 @@
         'House ruby mixed-berry compote',
         'Fine icing sugar dusting'
       ],
-      allergens: 'Contains dairy and wheat (gluten).',
+      allergens: 'For current ingredient and allergen details, contact the store before ordering.',
       image: 'assets/images/products/berry-bliss.jpg',
       pagePath: 'pages/products/berry-bliss.html'
     },
@@ -136,13 +136,13 @@
         'Where pure craft shines without disguise. Crisp caramelized pockets baked from rested vanilla-butter batter, brushed with warm cultured butter and served with golden amber syrup.',
       toppings: ['Cultured Butter', 'Warm Amber Syrup', 'Icing Dust'],
       ingredients: [
-        '12-hour rested Belgian batter with pearl sugar',
+        'Belgian waffle batter with pearl sugar',
         'Cultured unsalted butter',
         'Pure amber maple-caramel syrup',
         'Madagascar vanilla bean infusion',
         'Light icing sugar finish'
       ],
-      allergens: 'Contains dairy and wheat (gluten).',
+      allergens: 'For current ingredient and allergen details, contact the store before ordering.',
       image: 'assets/images/hero/hero-waffle.jpg',
       pagePath: 'pages/products/belgian-classic.html'
     },
@@ -169,7 +169,7 @@
         'Crunchy butterscotch pearls',
         'Warm whipped cream dollop'
       ],
-      allergens: 'Contains dairy, wheat (gluten), and soy.',
+      allergens: 'For current ingredient and allergen details, contact the store before ordering.',
       image: 'assets/images/products/caramel-crunch.jpg',
       pagePath: 'pages/products/caramel-crunch.html'
     },
@@ -190,12 +190,12 @@
         'For purists who prefer deep roasted cocoa over heavy sweetness. A crisp chocolate waffle coated in silky 70% dark chocolate couverture ganache and finished with crisp cocoa curls.',
       toppings: ['70% Dark Ganache', 'Cocoa Dust', 'Chocolate Curls'],
       ingredients: [
-        'Roasted cocoa 100% vegetarian waffle base',
+        'Roasted cocoa waffle base',
         '70% dark chocolate couverture ganache',
         'Dutched dark cocoa dusting',
         'Hand-shaved dark chocolate curls'
       ],
-      allergens: 'Contains dairy, wheat (gluten), and soy lecithin.',
+      allergens: 'For current ingredient and allergen details, contact the store before ordering.',
       image: 'assets/images/products/brownie-blast.jpg',
       pagePath: 'pages/products/dark-chocolate-delight.html'
     },
@@ -221,7 +221,7 @@
         'Crushed chocolate sandwich cookies',
         'Cookies-and-cream vanilla whip'
       ],
-      allergens: 'Contains dairy, wheat (gluten), and soy.',
+      allergens: 'For current ingredient and allergen details, contact the store before ordering.',
       image: 'assets/images/products/nutella-crunch.jpg',
       pagePath: 'pages/products/oreo-overload.html'
     },
@@ -248,7 +248,7 @@
         'Toasted roasted cashew & almond slivers',
         'Fudge crumble garnish'
       ],
-      allergens: 'Contains dairy, wheat (gluten), soy, and tree nuts (cashews, almonds).',
+      allergens: 'For current ingredient and allergen details, contact the store before ordering.',
       image: 'assets/images/products/brownie-blast.jpg',
       pagePath: 'pages/products/sizzling-chocolate.html'
     },
@@ -275,7 +275,7 @@
         'Light vanilla whipped cream',
         'Strawberry glaze finish'
       ],
-      allergens: 'Contains dairy, wheat (gluten), and soy lecithin.',
+      allergens: 'For current ingredient and allergen details, contact the store before ordering.',
       image: 'assets/images/products/berry-bliss.jpg',
       pagePath: 'pages/products/strawberry-dream.html'
     }
