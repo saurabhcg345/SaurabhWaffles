@@ -2083,16 +2083,6 @@ blockquote {
   margin-top: 1.75rem;
 }
 
-.btn--whatsapp {
-  background-color: #216b44;
-  color: #ffffff;
-  box-shadow: var(--shadow-sm);
-}
-
-.btn--whatsapp:hover {
-  background-color: #195636;
-  transform: translateY(-2px);
-}
 
 /* Info Cards Grid (Ingredients, Story, Offers, Franchise) */
 .info-grid-3 {
